@@ -1,0 +1,25 @@
+# Secrets and credentials
+.env
+.webui_secret_key
+.secrets/
+credentials.json
+token.json
+token*.json
+config/config.json
+
+# Local databases
+data/*.db
+
+# Temporary files
+.tmp/
+
+# Python virtual environments
+.ui_venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Windows
+desktop.ini
+Thumbs.db
